@@ -1,16 +1,21 @@
-## Hi there 👋
+# Morteza
 
-<!--
-**M0RTEZ4HR/M0RTEZ4HR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IDEAS → CODE → PROGRESS**
 
-Here are some ideas to get you started:
+> Building and sharing software, one project at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About this space
+
+This is where I share projects, document what I learn, and turn ideas into practical work.
+
+## Projects
+
+**01 / First project**
+
+Coming soon — the code and details will be shared when it's ready.
+
+---
+
+*Thanks for stopping by.*
